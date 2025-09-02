@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dr. Jaydeep Das Clinic — Dular Child Care Centre</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Google Fonts for Signature -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    body { font-family: "Inter", system-ui, -apple-system, Arial, sans-serif; }
+    .hero {
+      background: linear-gradient(135deg, rgba(13,148,136,.92), rgba(20,184,166,.92)),
+                  url("https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1600&auto=format&fit=crop") center/cover no-repeat;
+      color: #fff;
+      padding: 80px 0;
+    }
+    .section-title {
+      font-weight: 800;
+      color: #0d9488;
+      letter-spacing: .2px;
+    }
+    .badge-soft {
+      background: #e6fffa; color:#0f766e; border:1px solid #99f6e4;
+    }
+    .card-shadow { box-shadow: 0 10px 25px rgba(0,0,0,.08); border: 0; }
+    .fees-pill { font-weight:700; }
+    .sig {
+      font-family: "Great Vibes", cursive; font-size: 28px; letter-spacing: .5px;
+    }
+    .whatsapp-fab {
+      position: fixed; right: 18px; bottom: 18px; z-index: 1000;
+      width: 60px; height: 60px; border-radius: 50%;
+      background: #25d366; color: #fff; display:flex; align-items:center; justify-content:center;
+      box-shadow: 0 10px 18px rgba(37,211,102,.35); text-decoration: none; font-size: 28px;
+    }
+    .whatsapp-fab:hover { background: #1ebc5c; color:#fff; }
+    table.vax-table th { background:#0d9488; color:#fff; position: sticky; top:0; }
+    .hint { color:#64748b; font-size:.95rem; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background:#0f766e;">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Dular Child Care Centre</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#doctor">Doctor</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#vaccination">Vaccination</a></li>
+          <li class="nav-item"><a class="nav-link" href="#appointment">Appointment</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="container text-center">
+      <span class="badge badge-soft rounded-pill px-3 py-2">Pediatrics • Vaccination • Newborn Care</span>
+      <h1 class="display-5 fw-bold mt-3">Specialized Pediatric Care for Your Little Ones</h1>
+      <p class="lead mt-2 mb-4">हम आपके नन्हों की सेहत का संवेदनशील और विशेषज्ञ देखभाल के साथ ख्याल रखते हैं।</p>
+      <div class="d-flex gap-2 justify-content-center">
+        <a href="#appointment" class="btn btn-light btn-lg text-teal fw-semibold">Book Appointment</a>
+        <a class="btn btn-outline-light btn-lg" href="https://wa.me/916307547195?text=Hello%20Doctor%2C%20I%20want%20to%20book%20an%20appointment." target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- DOCTOR -->
+  <section id="doctor" class="py-5">
+    <div class="container">
+      <h2 class="section-title mb-4 text-center">Doctor Team</h2>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card card-shadow h-100">
+            <div class="card-body">
+              <h5 class="card-title mb-1">Dr. Jaydeep Das</h5>
+              <p class="mb-2 text-muted">MBBS, DCH, MD (Pediatrics)</p>
+              <span class="badge rounded-pill bg-success">15+ Years Experience</span>
+              <p class="mt-3 mb-0">Child Specialist • Newborn & Infant Care • Growth & Nutrition • Common Childhood Illness</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card card-shadow h-100">
+            <div class="card-body">
+              <h5 class="card-title mb-1">Assistant: Dr. Manali Mishra</h5>
+              <p class="mb-2 text-muted">Pediatric Assistant</p>
+              <p class="mb-0">Vaccination assistance • Follow-ups • Parent counselling</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-4">
+        <!-- Timings -->
+        <div class="col-md-6">
+          <div class="card card-shadow h-100">
+            <div class="card-body">
+              <h5 class="card-title">Clinic Timings</h5>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between"><span>Morning</span><strong>09:00 AM – 05:00 PM</strong></li>
+                <li class="list-group-item d-flex justify-content-between"><span>Evening</span><strong>06:00 PM – 08:00 PM</strong></li>
+              </ul>
+              <p class="hint mt-2 mb-0">Public holidays पर timings बदल सकते हैं — कृपया WhatsApp पर confirm कर लें।</p>
+            </div>
+          </div>
+        </div>
+        <!-- Fees -->
+        <div class="col-md-6">
+          <div class="card card-shadow h-100">
+            <div class="card-body">
+              <h5 class="card-title">Consultation Fees</h5>
+              <div class="d-flex justify-content-between align-items-center border rounded p-3 mb-2">
+                <span>General Check-up</span><span class="fees-pill badge bg-teal text-dark-subtle bg-opacity-10 text-success border border-success-subtle">₹ 500</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center border rounded p-3">
+                <span>Emergency Check-up</span><span class="fees-pill badge bg-danger-subtle text-danger border border-danger-subtle">₹ 800</span>
+              </div>
+              <p class="hint mt-2 mb-0">Vaccination की फीस यहाँ नहीं जोड़ी गई है — Vaccination details नीचे अलग सेक्शन में हैं।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title mb-4 text-center">Our Pediatric Services</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card card-shadow h-100">
+            <div class="card-body">
+              <h5 class="card-title">Pediatric Consultation</h5>
+              <p class="card-text">बच्चों की सामान्य बीमारियाँ, बुखार, खाँसी-जुकाम, एलर्जी आदि की जाँच व उपचार।</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card card-shadow h-100">
+            <div class="card-body">
+              <h5 class="card-title">Newborn & Infant Care</h5>
+              <p class="card-text">नवजात शिशुओं की जाँच, feeding guidance और विकास की निगरानी।</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card card-shadow h-100">
+            <div class="card-body">
+              <h5 class="card-title">Growth & Nutrition</h5>
+              <p class="card-text">ग्रोथ चार्ट, पोषण सलाह, एनीमिया/विटामिन-डी की कमी की पहचान व प्रबंधन।</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card card-shadow h-100">
+            <div class="card-body">
+              <h5 class="card-title">Vaccination</h5>
+              <p class="card-text">राष्ट्रीय/आईएपी शेड्यूल के अनुसार सभी अनिवार्य और वैकल्पिक टीके।</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card card-shadow h-100">
+            <div class="card-body">
+              <h5 class="card-title">Emergency Care</h5>
+              <p class="card-text">आपातकालीन परामर्श (समयानुसार) — पहले WhatsApp पर संपर्क करें।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VACCINATION -->
+  <section id="vaccination" class="py-5">
+    <div class="container">
+      <h2 class="section-title mb-4 text-center">Vaccination Schedule</h2>
+      <div class="card card-shadow">
+        <div class="card-body">
+          <div class="table-responsive" style="max-height: 520px;">
+            <table class="table table-striped align-middle vax-table">
+              <thead>
+                <tr>
+                  <th>Age</th>
+                  <th>Vaccine(s)</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>At Birth</td><td>BCG, OPV-0, Hepatitis-B (Birth dose)</td><td>As early as possible, preferably within 24 hrs</td></tr>
+                <tr><td>6 Weeks</td><td>DTaP/DPT-1, IPV/OPV-1, Hib-1, Hep-B-2, Rotavirus-1, PCV-1</td><td>As per IAP schedule</td></tr>
+                <tr><td>10 Weeks</td><td>DTaP/DPT-2, IPV/OPV-2, Hib-2, Rotavirus-2, PCV-2</td><td></td></tr>
+                <tr><td>14 Weeks</td><td>DTaP/DPT-3, IPV/OPV-3, Hib-3, Rotavirus-3 (if 3-dose), PCV-3</td><td></td></tr>
+                <tr><td>6 Months</td><td>Hepatitis-B-3, OPV (as per program)</td><td></td></tr>
+                <tr><td>9 Months</td><td>Measles/MMR-1</td><td>Measles-Rubella under UIP</td></tr>
+                <tr><td>12 Months</td><td>Hepatitis-A (1st dose)</td><td>Optional as advised</td></tr>
+                <tr><td>15 Months</td><td>MMR-2, Varicella-1, PCV Booster</td><td></td></tr>
+                <tr><td>16–18 Months</td><td>DPT Booster-1, IPV Booster, Hib Booster</td><td></td></tr>
+                <tr><td>2 Years</td><td>Typhoid (Conjugate)</td><td>Booster every 3 years (as advised)</td></tr>
+                <tr><td>4–6 Years</td><td>DPT Booster-2, OPV Booster, Varicella-2</td><td></td></tr>
+                <tr><td>10 Years</td><td>Tdap / Td</td><td>Booster</td></tr>
+                <tr><td>16 Years</td><td>Tdap / Td</td><td>Booster</td></tr>
+                <tr><td>Annual</td><td>Influenza</td><td>High-risk / as advised</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint mt-2 mb-0">यह शेड्यूल सामान्य मार्गदर्शन के लिए है — अंतिम सलाह आपके बच्चे की क्लिनिकल स्थिति के अनुसार डॉक्टर देंगे।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPOINTMENT -->
+  <section id="appointment" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title mb-4 text-center">Book Your Appointment</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <div class="card card-shadow">
+            <div class="card-body">
+              <p class="hint mb-3">Fill the form and confirm via WhatsApp. We will get back shortly.</p>
+              <form id="apptForm">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Mobile Number</label>
+                    <input type="tel" class="form-control" id="mobile" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Child’s Age (years)</label>
+                    <input type="number" min="0" class="form-control" id="age" />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Preferred Date</label>
+                    <input type="date" class="form-control" id="date" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Time Slot</label>
+                    <select class="form-select" id="slot" required>
+                      <option value="">Select</option>
+                      <option>Morning (09:00–12:00)</option>
+                      <option>Afternoon (12:00–05:00)</option>
+                      <option>Evening (06:00–08:00)</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Purpose of Visit</label>
+                    <select class="form-select" id="purpose" required>
+                      <option value="">Select</option>
+                      <option value="General Check-up">General Check-up (₹500)</option>
+                      <option value="Emergency Check-up">Emergency Check-up (₹800)</option>
+                      <option value="Vaccination">Vaccination (as advised)</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Message (optional)</label>
+                    <textarea class="form-control" rows="3" id="message" placeholder="Symptoms / Notes"></textarea>
+                  </div>
+                </div>
+                <div class="d-grid mt-4">
+                  <button type="submit" class="btn btn-teal btn-lg" style="background:#0d9488; border:none;">Send on WhatsApp</button>
+                </div>
+              </form>
+
+              <hr class="my-4" />
+              <h6 class="mb-2">Already visited?</h6>
+              <p class="hint">Upload/Share your previous prescription directly on WhatsApp.</p>
+              <a class="btn btn-outline-success" target="_blank"
+                 href="https://wa.me/916307547195?text=Hello%20Doctor%2C%20I%20am%20sharing%20my%20previous%20prescription.">
+                📲 Send Prescription on WhatsApp
+              </a>
+            </div>
+          </div>
+          <p class="hint mt-3 text-center">By submitting, you agree to be contacted over call/WhatsApp for confirmation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-5">
+    <div class="container">
+      <h2 class="section-title mb-4 text-center">Clinic Gallery</h2>
+      <div class="row g-4">
+        <div class="col-6 col-md-4">
+          <img class="img-fluid rounded shadow-sm" src="https://images.unsplash.com/photo-1584982751630-0c29f7f1b9b7?q=80&w=1200&auto=format&fit=crop" alt="Clinic Reception" />
+        </div>
+        <div class="col-6 col-md-4">
+          <img class="img-fluid rounded shadow-sm" src="https://images.unsplash.com/photo-1584982735265-11042d3953b6?q=80&w=1200&auto=format&fit=crop" alt="Waiting Area" />
+        </div>
+        <div class="col-6 col-md-4">
+          <img class="img-fluid rounded shadow-sm" src="https://images.unsplash.com/photo-1582719478185-2f57b5032f59?q=80&w=1200&auto=format&fit=crop" alt="Consultation Room" />
+        </div>
+      </div>
+      <p class="hint mt-3 text-center">Demo images — आप चाहें तो अपनी क्लिनिक की असली तस्वीरें बाद में बदल सकते हैं।</p>
+    </div>
+  </section>
+
+  <!-- CONTACT / MAP -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title mb-4 text-center">Contact & Location</h2>
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="card card-shadow h-100">
+            <div class="card-body">
+              <h5 class="card-title">Dr. Jaydeep Das Clinic — Dular Child Care Centre</h5>
+              <p class="mb-2"><strong>Address:</strong> Mati Road, in front of Tehsil, Akbarpur (Kanpur Dehat), Uttar Pradesh</p>
+              <p class="mb-2"><strong>Phone:</strong> 6307547195</p>
+              <p class="mb-3"><strong>Email:</strong> (add your email here)</p>
+              <a class="btn btn-success me-2" target="_blank" href="https://wa.me/916307547195">Chat on WhatsApp</a>
+              <a class="btn btn-outline-primary" target="_blank" href="https://maps.app.goo.gl/YQa96fYJk94oTu6n8?g_st=aw">Open in Google Maps</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="ratio ratio-16x9 card-shadow rounded">
+            <!-- Embed using a place search so it always renders -->
+            <iframe
+              src="https://www.google.com/maps?q=Dular+Child+Care+Centre+Akbarpur+Kanpur+Dehat&output=embed"
+              style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <p class="hint mt-2 mb-0">ऊपर का एम्बेड एक जेनरिक place search है — आपके दिये लिंक का बटन भी साथ में दिया है।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-center text-white" style="background:#0f766e;">
+    <div class="container">
+      <div>© <span id="year"></span> Dular Child Care Centre</div>
+      <div class="mt-1 sig">Designed by Aarav Srivastav</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp FAB -->
+  <a class="whatsapp-fab" href="https://wa.me/916307547195" target="_blank" aria-label="Chat on WhatsApp">💬</a>
+
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <script>
+    // current year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Appointment -> WhatsApp submit
+    const form = document.getElementById("apptForm");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const mobile = document.getElementById("mobile").value.trim();
+      const age = document.getElementById("age").value.trim();
+      const date = document.getElementById("date").value;
+      const slot = document.getElementById("slot").value;
+      const purpose = document.getElementById("purpose").value;
+      const msg = document.getElementById("message").value.trim();
+
+      // Fees logic per your instruction
+      let fee = "";
+      if (purpose === "General Check-up") fee = "₹500";
+      else if (purpose === "Emergency Check-up") fee = "₹800";
+      else fee = "As advised";
+
+      const lines = [
+        "*Appointment Request*",
+        `Name: ${name}`,
+        `Mobile: ${mobile}`,
+        age ? `Child's Age: ${age}` : null,
+        `Date: ${date}`,
+        `Slot: ${slot}`,
+        `Purpose: ${purpose}`,
+        `Fees: ${fee}`,
+        msg ? `Message: ${msg}` : null
+      ].filter(Boolean);
+
+      const text = encodeURIComponent(lines.join("\n"));
+      const wa = "https://wa.me/916307547195?text=" + text;
+      window.open(wa, "_blank");
+    });
+  </script>
+</body>
+</html>
